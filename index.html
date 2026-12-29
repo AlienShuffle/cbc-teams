@@ -55,6 +55,16 @@
       margin-top: 1rem;
     }
 
+    .guest-info {
+      margin-bottom: 0.25rem;
+    }
+
+    .guest-details {
+      list-style: disc;
+      margin: 0 0 1rem;
+      padding-left: 1.5rem;
+    }
+
     a {
       display: block;
       padding: 1.25rem;
@@ -81,9 +91,15 @@
   </header>
   <main>
     <h1>CBC M365 Resources</h1>
-    <p>Quick links for CBC volunteers.</p>
+    <p>Always login first through Microsoft <b>My Apps</b> to access CBC resources</p>
+    <p class="guest-info">Guest Users will login using their non-CBC email accounts (e.g., yourname@gmail.com).</p>
+    <ul class="guest-details">
+      <li>Gmail users will be authenticated via Google OAuth.</li>
+    </ul>
+    <p>For CBC members, use your CBC email account to login.</p>
     <ul>
-      <li><a href="https://myapps.microsoft.com/calvarybc.onmicrosoft.com">Microsoft My Apps</a></li>
+      <li><a href="https://myapps.microsoft.com/calvarybc.onmicrosoft.com">Microsoft My Apps (Login here)</a></li>
+      <li><a href="https://teams.microsoft.com">Microsoft Teams (collaboration)</a></li>
     </ul>
   </main>
 </body>
