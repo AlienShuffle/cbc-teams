@@ -16,7 +16,19 @@
       margin: 0;
       min-height: 100vh;
       display: grid;
+      grid-template-rows: auto 1fr;
       place-items: center;
+    }
+
+    header {
+      justify-self: start;
+      padding: 1rem;
+    }
+
+    header img {
+      display: block;
+      max-width: 100%;
+      height: auto;
     }
 
     main {
@@ -64,6 +76,9 @@
   </style>
 </head>
 <body>
+  <header>
+    <img src="cbc-logo.png" alt="Calvary Bible Church" width="270" height="180">
+  </header>
   <main>
     <h1>CBC Microsoft 365 Resources</h1>
     <p>Quick links for CBC volunteers.</p>
