@@ -27,8 +27,12 @@
       padding: 1rem;
     }
 
+    header a,
     header img {
       display: block;
+    }
+
+    header img {
       max-width: 100%;
       height: auto;
     }
@@ -67,7 +71,7 @@
       padding-left: 1.5rem;
     }
 
-    a {
+    main a {
       display: block;
       padding: 1.25rem;
       border: 1px solid #c8d3e2;
@@ -77,7 +81,7 @@
       font-weight: 600;
     }
 
-    a:hover {
+    main a:hover {
       background: #e8f1fb;
     }
 
@@ -88,10 +92,13 @@
 
     @media (max-width: 600px) {
       header {
+        padding-bottom: 0;
+      }
+
+      header a {
         /* Crop the transparent space below the logo. */
         height: 110px;
         overflow: hidden;
-        padding-bottom: 0;
       }
 
       main {
@@ -107,7 +114,9 @@
 </head>
 <body>
   <header>
-    <img src="cbc-logo.png" alt="Calvary Bible Church" width="270" height="180">
+    <a href="https://calvarybiblechurchnj.org/">
+      <img src="cbc-logo.png" alt="Calvary Bible Church" width="270" height="180">
+    </a>
   </header>
   <main>
     <h1>CBC M365 Resources</h1>
